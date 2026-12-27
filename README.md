@@ -1,69 +1,47 @@
+<!-- Animated header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=E-Commerce%20Sales%20Analytics&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="E-Commerce Sales Analytics banner"/>
+</p>
 
-# 🛒 E-Commerce Sales Business Analytics
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Turning+Raw+Sales+Data+into+Business+Insights;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Explore+Trends.+Measure+Performance.+Find+Opportunities." alt="Typing animation"/>
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=500&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=E-Commerce+Sales+Analytics;Turning+Data+into+Business+Insights;Python+%7C+SQL+%7C+Data+Analysis" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/Project-Data%20Analytics-167D9A?style=for-the-badge" alt="Project type"/>
+  <img src="https://img.shields.io/badge/Python-Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-Business%20Queries-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Status-Completed-2E8B57?style=for-the-badge" alt="Project status"/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" />
+  <b>A practical end-to-end analytics project exploring sales, profit, products, customers, regions, and discount performance.</b>
 </p>
 
-## 📌 Project Overview
+---
 
-This project focuses on analyzing E-Commerce sales data to identify business trends, understand customer purchasing behavior, evaluate product performance, and generate meaningful business insights using Python, SQL, and data visualization.
+## ✨ Project Overview
 
-The analysis helps understand sales performance, profitability, regional trends, and the impact of discounts on business revenue.
+This project analyzes an e-commerce orders dataset to understand business performance and uncover patterns that can support better decisions. It combines data cleaning, exploratory data analysis, SQL querying, and visual storytelling.
 
-## 🎯 Project Objectives
+The analysis focuses on questions such as:
+- How much revenue and profit did the business generate?
+- Which product categories and products perform best?
+- Which regions contribute the most to sales and profit?
+- How do sales change over time?
+- How do discounts affect profitability?
+- Who are the highest-value customers?
 
-- Analyze overall sales and profit performance.
-- Identify top-performing product categories.
-- Understand regional sales and profit distribution.
-- Analyze monthly sales trends.
-- Identify top-selling products and customers.
-- Evaluate the impact of discounts on profitability.
-- Generate actionable business insights.
+## 📊 Business Snapshot
 
-## 🛠️ Tools & Technologies
+<p align="center">
+  <img src="https://img.shields.io/badge/Total%20Sales-114%2C850.80-1F6FEB?style=for-the-badge" alt="Total sales"/>
+  <img src="https://img.shields.io/badge/Total%20Profit-7%2C537.47-238636?style=for-the-badge" alt="Total profit"/>
+  <img src="https://img.shields.io/badge/Orders-1%2C000-8957E5?style=for-the-badge" alt="Orders"/>
+  <img src="https://img.shields.io/badge/Units%20Sold-2%2C091-DB6D28?style=for-the-badge" alt="Units sold"/>
+</p>
 
-| Tool | Purpose |
-|---|---|
-| Python | Data analysis |
-| Pandas | Data cleaning and manipulation |
-| NumPy | Numerical operations |
-| Matplotlib | Data visualization |
-| SQL | Business data analysis |
-| SQLite | Database management |
-| Jupyter Notebook | Analysis environment |
-| Power BI | Data preparation and export |
-
-## 📂 Dataset Information
-
-- **Total Records:** 1,000
-- **Total Columns:** 13
-- **Missing Values:** 0
-- **Duplicate Records:** 0
-
-### Dataset Columns
-
-- Order ID
-- Order Date
-- Customer ID
-- Customer Name
-- Segment
-- Region
-- Product ID
-- Category
-- Product Name
-- Sales
-- Quantity
-- Discount
-- Profit
-
-## 📊 Key Performance Indicators (KPIs)
-
-| KPI | Value |
+| KPI | Result |
 |---|---:|
 | Total Sales | 114,850.80 |
 | Total Profit | 7,537.47 |
@@ -72,125 +50,166 @@ The analysis helps understand sales performance, profitability, regional trends,
 | Average Order Value | 114.85 |
 | Overall Profit Margin | 6.56% |
 
-## 🔍 Analysis Performed
+<sub>Figures are based on the dataset and analysis included in this repository.</sub>
 
-### 1. Data Cleaning
-- Checked missing values.
-- Removed duplicate records where applicable.
-- Converted order dates into datetime format.
-- Prepared data for further analysis.
+## 🧰 Tools & Technologies
 
-### 2. Sales Analysis
-- Calculated total sales and profit.
-- Analyzed category-wise sales.
-- Identified top-selling products.
-- Evaluated monthly sales performance.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+</p>
 
-### 3. Regional Analysis
-- Compared sales across different regions.
-- Analyzed regional profit.
-- Identified regions with higher order volumes.
+| Tool | How it is used |
+|---|---|
+| Python | Data analysis and workflow |
+| Pandas & NumPy | Data cleaning, transformation, and calculations |
+| Matplotlib | Charts and visual exploration |
+| SQL & SQLite | Business queries and KPI analysis |
+| Jupyter Notebook | Reproducible analysis |
+| Excel / Power BI | Further exploration and dashboard-ready reporting |
 
-### 4. Customer Analysis
-- Identified top customers by sales.
-- Analyzed customer purchasing patterns.
+## 🔄 Analysis Workflow
 
-### 5. Discount Analysis
-- Evaluated the relationship between discounts and profitability.
-- Identified discount levels associated with losses.
+```mermaid
+flowchart TD
+    A[Raw E-Commerce Dataset] --> B[Data Inspection]
+    B --> C[Cleaning & Preparation]
+    C --> D[Exploratory Data Analysis]
+    D --> E[SQL Business Queries]
+    E --> F[Visualizations & KPIs]
+    F --> G[Business Insights]
+    G --> H[Dashboard-ready Data]
+```
 
-### 6. SQL Analysis
-- Created a sales table using SQLite.
-- Calculated business KPIs.
-- Performed category-wise and region-wise analysis.
-- Analyzed monthly sales and discount performance.
+## 🔍 Work Performed
 
-## 📈 Key Business Insights
+<details>
+  <summary><b>1. Data Cleaning & Preparation</b></summary>
 
-- Furniture generated the highest sales among all categories.
-- Office Supplies achieved the highest profit margin at approximately 16.38%.
-- The East region generated the highest total profit.
-- August 2025 recorded the highest monthly sales.
-- Writing Desk was the top-selling product.
-- Higher discounts negatively affected profitability.
-- Discounts of 25% and 30% resulted in negative overall profit.
+  - Inspected dataset structure and data types.
+  - Checked missing values and duplicate records.
+  - Converted order dates into datetime format.
+  - Prepared cleaned data for analysis and storage.
+</details>
 
-## 📊 Data Visualization
+<details>
+  <summary><b>2. Sales & Product Analysis</b></summary>
 
-The project includes visualizations created using Matplotlib:
+  - Calculated sales, profit, quantity, and order KPIs.
+  - Compared performance across product categories.
+  - Identified top products by sales.
+  - Explored monthly sales trends.
+</details>
 
-- Category-wise Sales Analysis
-- Region-wise Profit Analysis
-- Monthly Sales Trends
-- Category-wise Profit Analysis
-- Top 10 Products by Sales
-- Top 10 Customers by Sales
-- Discount vs Profit Analysis
-- Regional Sales and Profit Comparison
+<details>
+  <summary><b>3. Regional & Customer Analysis</b></summary>
 
-## 📁 Project Structure
+  - Compared sales and profit across regions.
+  - Explored order distribution by region.
+  - Identified top customers by sales.
+  - Reviewed customer purchasing patterns.
+</details>
+
+<details>
+  <summary><b>4. Discount & Profitability Analysis</b></summary>
+
+  - Compared discount levels with profit.
+  - Investigated discount ranges associated with losses.
+  - Reviewed category-level profitability.
+</details>
+
+<details>
+  <summary><b>5. SQL Analysis</b></summary>
+
+  - Stored and queried sales data using SQLite.
+  - Wrote queries for business KPIs.
+  - Performed category-wise, region-wise, and monthly analysis.
+  - Explored discount and profitability patterns.
+</details>
+
+## 💡 Key Business Insights
+
+- **Furniture** generated the highest sales among the product categories.
+- **Office Supplies** recorded the highest category profit margin (approximately **16.38%**).
+- The **East** region generated the highest total profit.
+- **August 2025** recorded the highest monthly sales in the analyzed data.
+- **Writing Desk** was the top-selling product by sales.
+- Higher discounting was associated with weaker profitability; discount levels of **25% and 30%** resulted in negative overall profit in this dataset.
+
+> These findings describe this dataset and should not be treated as universal e-commerce benchmarks.
+
+## 📈 Visual Analysis
+
+The notebook contains visual exploration of:
+
+- Category-wise sales and profit
+- Region-wise sales and profit
+- Monthly sales trends
+- Top 10 products by sales
+- Top 10 customers by sales
+- Discount versus profit
+- Regional sales and profit comparison
+
+## 🗂️ Repository Structure
 
 ```text
 E-Commerce-Sales-Business-Analytics/
 │
-├── Ecommerce_Sales_Practice_Dataset.csv
-├── Ecommerce_Sales_Cleaned.csv
-├── ecommerce_sales.db
-├── Untitled.ipynb
+├── Ecommerce_Sales_Practice_Dataset.csv   # Practice / source dataset
+├── Ecommerce_Sales_Cleaned.csv            # Cleaned dataset
+├── ecommerce_sales.db                     # SQLite database
+├── Untitled.ipynb                          # Analysis notebook
 ├── LICENSE
 └── README.md
 ```
 
-## 🚀 How to Run This Project
+## 🚀 Run This Project Locally
 
-1. Clone the repository:
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/amankumardev/E-Commerce-Sales-Business-Analytics.git
-```
-
-2. Navigate to the project directory:
-
-```bash
 cd E-Commerce-Sales-Business-Analytics
 ```
 
-3. Install the required libraries:
+**2. Install dependencies**
 
 ```bash
 pip install pandas numpy matplotlib jupyter
 ```
 
-4. Open Jupyter Notebook:
+**3. Launch Jupyter Notebook**
 
 ```bash
 jupyter notebook
 ```
 
-5. Open `Untitled.ipynb` and run the cells.
+**4. Open `Untitled.ipynb` and run the cells** to explore the analysis.
 
-## 💡 Future Improvements
+## 🌱 Possible Next Steps
 
-- Build an interactive Power BI dashboard.
-- Add advanced customer segmentation.
-- Perform sales forecasting.
-- Develop an interactive business analytics dashboard.
-- Explore machine learning techniques for sales prediction.
+- Build and publish an interactive Power BI dashboard.
+- Add customer segmentation (for example, RFM analysis).
+- Develop a sales forecasting model.
+- Add automated reporting for recurring business KPIs.
 
 ## 👨‍💻 Author
 
-**Aman Kumar**
-
-- GitHub: [amankumardev](https://github.com/amankumardev)
-- LinkedIn: [Aman Kumar](https://www.linkedin.com/in/aman-kumar-615b5a292/)
-- Portfolio: [My Portfolio](https://aman-portfolio-2.onrender.com/)
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" />
+  <b>Aman Kumar</b><br/>
+  <a href="https://github.com/amankumardev">GitHub</a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/aman-kumar-615b5a292/">LinkedIn</a> &nbsp;•&nbsp;
+  <a href="https://aman-portfolio-2.onrender.com/">Portfolio</a>
 </p>
 
-<h3 align="center">Thank You for Visiting My Project! 😊</h3>
-
 <p align="center">
-  ⭐ If you find this project useful, consider giving it a star!
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=110&section=footer" width="100%" alt="Footer banner"/>
+  <b>Thanks for visiting! If this project was useful, consider leaving a ⭐</b>
 </p>
