@@ -1,10 +1,10 @@
-<!-- Animated header -->
+<!-- Clean animated title banner: no wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=E-Commerce%20Sales%20Analytics&fontSize=34&fontColor=ffffff&animation=twinkling&fontAlignY=38" width="100%" alt="E-Commerce Sales Analytics banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,50:242B36,100:3A2E25&height=145&section=header&text=E-Commerce%20Sales%20Analytics&fontSize=32&fontColor=F4A261&animation=twinkling&fontAlignY=52" width="100%" alt="Animated dark analytics title banner"/>
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Turning+Raw+Sales+Data+into+Business+Insights;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Explore+Trends.+Measure+Performance.+Find+Opportunities." alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=F4A261&center=true&vCenter=true&width=700&lines=Turning+Raw+Sales+Data+into+Business+Insights;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Explore+Trends.+Measure+Performance.+Find+Opportunities." alt="Typing animation"/>
 </h3>
 
 <p align="center">
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=900&color=2C9AB7&center=true&vCenter=true&width=620&lines=1%2C000+Orders+Analyzed;114%2C850.80+in+Total+Sales;7%2C537.47+in+Total+Profit;Insights+That+Support+Smarter+Decisions" alt="Animated project highlights"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=1%2C000+Orders+Analyzed;114%2C850.80+in+Total+Sales;7%2C537.47+in+Total+Profit;Insights+That+Support+Smarter+Decisions" alt="Animated project highlights"/>
 </p>
 
 ---
@@ -82,7 +82,7 @@ The analysis focuses on questions such as:
 ## 🔄 Analysis Workflow
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Collect+%E2%86%92+Clean+%E2%86%92+Analyze;Query+%E2%86%92+Visualize+%E2%86%92+Recommend" alt="Animated analytics workflow"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=F4A261&center=true&vCenter=true&width=520&lines=Collect+%E2%86%92+Clean+%E2%86%92+Analyze;Query+%E2%86%92+Visualize+%E2%86%92+Recommend" alt="Animated analytics workflow"/>
 </p>
 
 ```mermaid
@@ -145,7 +145,7 @@ flowchart TD
 ## 💡 Key Business Insights
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1100&color=2EAD76&center=true&vCenter=true&width=540&lines=Find+the+best-performing+categories;Understand+regional+profitability;Spot+the+impact+of+discounts" alt="Animated business insights"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1100&color=7EE787&center=true&vCenter=true&width=540&lines=Find+the+best-performing+categories;Understand+regional+profitability;Spot+the+impact+of+discounts" alt="Animated business insights"/>
 </p>
 
 - **Furniture** generated the highest sales among the product categories.
@@ -222,8 +222,8 @@ jupyter notebook
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=110&section=footer" width="100%" alt="Footer banner"/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Thanks+for+exploring+my+project!;Turning+data+into+better+decisions+%F0%9F%9A%80;Star+the+repo+if+you+found+it+useful+%E2%AD%90" alt="Animated thank-you message"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,100:3A2E25&height=5&section=footer" width="100%" alt="Minimal footer divider"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=F4A261&center=true&vCenter=true&width=520&lines=Thanks+for+exploring+my+project!;Turning+data+into+better+decisions+%F0%9F%9A%80;Star+the+repo+if+you+found+it+useful+%E2%AD%90" alt="Animated thank-you message"/>
   <br/>
   <b>If this project was useful, consider leaving a ⭐</b>
 </p>
